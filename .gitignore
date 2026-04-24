@@ -1,0 +1,15 @@
+.codex
+
+# Node / frontend dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Java / Maven build output
+target/
+.mvn/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
